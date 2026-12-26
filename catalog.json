@@ -287,6 +287,34 @@
    "sha256": "3c8a99c3d4c52135ad9f9eec1118485f33d327e4138d3ca5138bbc92c47c0785"
   },
   {
+   "id": "black-death",
+   "title": "The Black Death",
+   "author": "Philip Ziegler",
+   "shelf": "ideas",
+   "topic": "European history",
+   "color": "#4A4E69",
+   "art": "clock",
+   "version": 1,
+   "tagline": "Three years that killed a third of Europe, or perhaps a half",
+   "about": "Philip Ziegler, an English historian, gathered the scattered research on the plague of 1347 to 1350 into one readable book in 1969. These ideas follow the disease from the Black Sea to a quiet English village, and ask what it did to the people who were left. Science has learned a lot since he wrote, and the story says where.",
+   "ideas": [
+    "Twelve ships at Messina",
+    "What it was",
+    "The father who buried five",
+    "The pope between two fires",
+    "Thirty three days and a half",
+    "The well poisoners who weren't",
+    "The summer it came to England",
+    "One village",
+    "The other side of the sea",
+    "What the survivors asked for"
+   ],
+   "minutes": 53,
+   "size": 9946424,
+   "file": "books/black-death-1.zip",
+   "sha256": "0b810e4e4e743c8ca2b6c3a5b81339e3eb29f2418316f1e1966ca11db25f4830"
+  },
+  {
    "id": "body-keeps-the-score",
    "title": "The Body Keeps the Score",
    "author": "Bessel van der Kolk",
