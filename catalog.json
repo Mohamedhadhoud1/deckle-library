@@ -1,20 +1,46 @@
 {
  "deckle": 1,
  "app": {
-  "code": 27,
-  "version": "1.27",
+  "code": 28,
+  "version": "1.28",
   "notes": [
-   "100 new opening quotes in simple English."
+   "A softer opening: the quote fades in and out."
   ],
   "size": 689672,
-  "file": "app/Deckle-1.27.apk",
-  "sha256": "dd1292dd687ea1fe9e6336bb3cc9f1b38a585fbcb499b48b371c23c114ec5280"
+  "file": "app/Deckle-1.28.apk",
+  "sha256": "2c363cc59c3357e3c7450416fe3d30691acdbee195e1ffd314cd820989a62410"
  },
  "quotes": {
   "version": 2,
   "file": "quotes.txt"
  },
  "books": [
+  {
+   "id": "all-these-fools",
+   "title": "What Do We Do with All These Fools?",
+   "author": "Theodor Paleologu",
+   "shelf": "ideas",
+   "topic": "Philosophy",
+   "color": "#A3541C",
+   "art": "two",
+   "version": 1,
+   "tagline": "Two and a half thousand years of advice about fools, starting with the one in the mirror",
+   "about": "The Romanian philosopher Theodor Paleologu asks how to live among fools without becoming one. This is a tour of the thinkers he calls on, Socrates, the Cynics, the Stoics, Lucian, Erasmus, Flaubert and the Gospels. It was made from descriptions and reviews of his 2026 book, with the old stories told from the originals.",
+   "ideas": [
+    "A rude and serious question",
+    "The man who knew that he didn't know",
+    "The dog in the market place",
+    "The emperor's morning exercise",
+    "The snake with the blond wig",
+    "Laughing at the learned",
+    "The novelist and the lead lid",
+    "For they know not what they do"
+   ],
+   "minutes": 42,
+   "size": 7935648,
+   "file": "books/all-these-fools-1.zip",
+   "sha256": "3cfd2be573e9eab5687bcb1786af8e4a24c6946c96d1201b1c3808b7d581871f"
+  },
   {
    "id": "art-of-impossible",
    "title": "The Art of Impossible",
@@ -191,6 +217,31 @@
    "size": 14307182,
    "file": "books/crusades-through-arab-eyes-2.zip",
    "sha256": "0b4fefe681a535d769e4013247e2803fe7694265717ecbd34de83dedc544b198"
+  },
+  {
+   "id": "deep-work",
+   "title": "Deep Work",
+   "author": "Cal Newport",
+   "shelf": "ideas",
+   "topic": "Productivity",
+   "color": "#0B4F5E",
+   "art": "lock",
+   "version": 1,
+   "tagline": "What full attention can do, and the odd things people do to protect it",
+   "about": "Cal Newport argues that the ability to concentrate without distraction is getting rarer just as it is becoming more valuable. These ideas follow the towers, hotel rooms and rituals people have built to think in, and test how far the argument holds.",
+   "ideas": [
+    "The locked room in the tower",
+    "What the last task leaves behind",
+    "Four ways to shut a door",
+    "A suite at the Balmoral",
+    "Learn to be bored",
+    "The swordsmith's afternoon",
+    "Shutdown, complete"
+   ],
+   "minutes": 35,
+   "size": 6594607,
+   "file": "books/deep-work-1.zip",
+   "sha256": "fecd639d96faca53d98d71bcef0f471ff7c30fcfe5f1f11f7d0f258c5540f3d1"
   },
   {
    "id": "destiny-disrupted",
@@ -419,6 +470,32 @@
    "sha256": "38603f489533b597d4d759e69342bc5b9e95218c2ee8a25bb48daec0f5f251c8"
   },
   {
+   "id": "lessons-of-history",
+   "title": "The Lessons of History",
+   "author": "Will and Ariel Durant",
+   "shelf": "ideas",
+   "topic": "World history",
+   "color": "#5B4B8A",
+   "art": "clock",
+   "version": 1,
+   "tagline": "Two people read all of history, then said what it came to in a hundred pages",
+   "about": "After decades of writing the story of civilization, a husband and wife stopped in 1968 to ask what it had taught them. These ideas follow their boldest answers on nature, equality, money, war and progress, and show where later historians would argue back.",
+   "ideas": [
+    "Roller skates to the wedding",
+    "The ground under the empire",
+    "Free or equal",
+    "Yesterday's virtue, today's sin",
+    "Solon and the angry rich",
+    "The emperor's price list",
+    "268 years of peace",
+    "What we hand on"
+   ],
+   "minutes": 41,
+   "size": 8055440,
+   "file": "books/lessons-of-history-1.zip",
+   "sha256": "1dd4b1b7b18b970c238b7056b9b0703979ea9eaea656d7a2361f603534f27488"
+  },
+  {
    "id": "longitude",
    "title": "Longitude",
    "author": "Dava Sobel",
@@ -443,6 +520,31 @@
    "size": 7472373,
    "file": "books/longitude-2.zip",
    "sha256": "069b8ece134cf89c7aa3b7dbc035e909c2c02ac2c768f5c42fca65fe60c8555e"
+  },
+  {
+   "id": "make-it-stick",
+   "title": "Make It Stick",
+   "author": "Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel",
+   "shelf": "ideas",
+   "topic": "Psychology",
+   "color": "#00796B",
+   "art": "gears",
+   "version": 1,
+   "tagline": "Why the learning that feels good fades, and the kind that feels bad stays",
+   "about": "Two memory scientists and a storyteller explain which ways of learning last. Through pilots, surgeons, baseball players and children throwing beanbags, these ideas show why the comfortable methods fool us and what to do in their place.",
+   "ideas": [
+    "The comfortable lie",
+    "Beanbags in the gym",
+    "Twelve painters in a muddle",
+    "Let it go a little",
+    "The surgeon who tried first",
+    "The jet that fell out of the sky",
+    "Mark Twain's garden"
+   ],
+   "minutes": 36,
+   "size": 6731491,
+   "file": "books/make-it-stick-1.zip",
+   "sha256": "cafd665b1cad82a53cc88a49036a8021e1a0f27d0838dd157c222ae4f9017591"
   },
   {
    "id": "mating-in-captivity",
@@ -496,6 +598,32 @@
    "size": 8287758,
    "file": "books/meditations-3.zip",
    "sha256": "2c0938485a24dbe15269d2db11cf90ea91b70eb301748e0ebf40b37cc065d96f"
+  },
+  {
+   "id": "mind-of-napoleon",
+   "title": "The Mind of Napoleon",
+   "author": "Napoleon Bonaparte",
+   "shelf": "ideas",
+   "topic": "European history",
+   "color": "#1C3F94",
+   "art": "flag",
+   "version": 1,
+   "tagline": "What he said about love, God, law, war and himself, and when to doubt him",
+   "about": "Napoleon never wrote the book of his ideas, so in 1955 the historian J. Christopher Herold built it from his letters, orders and recorded talk. These ideas go through that mind room by room, with the lights on.",
+   "ideas": [
+    "The man who dictated his own legend",
+    "Drawers in the head",
+    "The general who read love stories",
+    "Led by ribbons",
+    "A prophet in every country",
+    "The book of two thousand rules",
+    "The hill he gave away",
+    "Fourteen days in a sledge"
+   ],
+   "minutes": 37,
+   "size": 7414300,
+   "file": "books/mind-of-napoleon-1.zip",
+   "sha256": "6541d1822986865c317bcffa8447ab313f4e7a15b87d05ee5d261b8976ea45f9"
   },
   {
    "id": "motivation-manifesto",
@@ -795,6 +923,31 @@
    "size": 14047621,
    "file": "books/thinking-fast-and-slow-4.zip",
    "sha256": "6922a25833ede284785746894d85576a798b7f2ff2d667a0495b78ceab42709e"
+  },
+  {
+   "id": "what-happened-to-you",
+   "title": "What Happened to You?",
+   "author": "Oprah Winfrey and Bruce D. Perry",
+   "shelf": "ideas",
+   "topic": "Psychology",
+   "color": "#C4622D",
+   "art": "seed",
+   "version": 1,
+   "tagline": "One changed question, and what it opens up",
+   "about": "A television host who was hurt as a child and a psychiatrist who has spent his life with hurt children talk to each other. They explain how early years shape a brain, and why rhythm and people matter so much. Parts of it are sad, and it is honest about what is still argued over.",
+   "ideas": [
+    "The question that got turned round",
+    "The motorbike on a quiet street",
+    "The boy and the aftershave",
+    "Why we rock babies",
+    "The quiet child nobody worries about",
+    "Poor in people",
+    "The night on the porch"
+   ],
+   "minutes": 34,
+   "size": 6449380,
+   "file": "books/what-happened-to-you-1.zip",
+   "sha256": "c41b4687de51cbc044e0829511ba025a8244816dba9fa1ae34c308ef3a8f688e"
   },
   {
    "id": "why-nations-fail",
