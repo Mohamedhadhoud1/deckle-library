@@ -16,6 +16,35 @@
  },
  "books": [
   {
+   "id": "1453",
+   "title": "1453",
+   "author": "Roger Crowley",
+   "shelf": "ideas",
+   "topic": "World history",
+   "color": "#7C2D3A",
+   "art": "tower",
+   "version": 1,
+   "tagline": "Fifty three days, a thousand year old wall, and a sultan of twenty one",
+   "about": "In the spring of 1453 the Ottoman sultan Mehmed II laid siege to Constantinople, the last great city of the Roman Empire in the East. Roger Crowley tells the story from the letters and diaries of people on both sides of the wall. These ideas follow the siege in order, from the prophecy behind it to the myths that came after.",
+   "ideas": [
+    "The city everyone wanted",
+    "The boy they laughed at",
+    "The man who sold the bigger gun",
+    "The wall that had never been beaten",
+    "The day four ships beat a fleet",
+    "Ships on a hillside",
+    "The war under the ground",
+    "Signs in the sky",
+    "One hour before sunrise",
+    "The conqueror's silence",
+    "What the fall did, and didn't do"
+   ],
+   "minutes": 52,
+   "size": 9888150,
+   "file": "books/1453-1.zip",
+   "sha256": "80ca5a87f2291c4f29d6ab3ca6edcfb77dc3e0bff7056349623149c8bc21682d"
+  },
+  {
    "id": "all-these-fools",
    "title": "What Do We Do with All These Fools?",
    "author": "Theodor Paleologu",
@@ -347,6 +376,33 @@
    "sha256": "bfe30778bfc6809ec5fc718fc5570cbe4a310cb3ac045cd460b9245731a61c83"
   },
   {
+   "id": "courage-to-be-disliked",
+   "title": "The Courage to Be Disliked",
+   "author": "Ichiro Kishimi and Fumitake Koga",
+   "shelf": "ideas",
+   "topic": "Philosophy",
+   "color": "#7048A8",
+   "art": "key",
+   "version": 1,
+   "tagline": "An angry young man argues for five nights with a philosopher who says that anyone can change",
+   "about": "This Japanese bestseller turns the ideas of Alfred Adler, once a colleague of Freud, into a quarrel between a philosopher and a furious young visitor. These ideas follow the argument through its five nights, add the true story of Adler himself, and say where his critics think he goes too far.",
+   "ideas": [
+    "The graveyard that wasn't there",
+    "The cup of coffee",
+    "The doctor beside the fairground",
+    "The novel in the drawer",
+    "Whose task is this?",
+    "Don't say well done",
+    "The price of being free",
+    "What the army doctor saw",
+    "Dots, not a line"
+   ],
+   "minutes": 43,
+   "size": 8060958,
+   "file": "books/courage-to-be-disliked-1.zip",
+   "sha256": "f0e9b35f44c3c431aa438e80ddeb1af893a63003b127464d65241e9c1167d270"
+  },
+  {
    "id": "crusades-through-arab-eyes",
    "title": "The Crusades Through Arab Eyes",
    "author": "Amin Maalouf",
@@ -617,6 +673,36 @@
    "size": 5589004,
    "file": "books/elements-of-style-1.zip",
    "sha256": "b2ef03d5aed73304123722fd24b0e9d87aa59a192795cfd5dd5a7dfda6bb5a1c"
+  },
+  {
+   "id": "emperor-of-all-maladies",
+   "title": "The Emperor of All Maladies",
+   "author": "Siddhartha Mukherjee",
+   "shelf": "ideas",
+   "topic": "Science",
+   "color": "#7A2E4D",
+   "art": "shield",
+   "version": 1,
+   "tagline": "Four thousand years of a disease that is made from ourselves",
+   "about": "Siddhartha Mukherjee was training as a cancer doctor in Boston when he set out to write the life story of cancer, as if it were a person. It runs from an Egyptian scroll to modern drugs. These ideas follow the patients, the stubborn doctors and the mistakes that taught them what they were fighting.",
+   "ideas": [
+    "A headache in Ipswich",
+    "The queen's secret",
+    "The surgeon who cut deeper",
+    "The doctor in the basement",
+    "Poison from a sunken ship",
+    "Four drugs at once",
+    "The price of a hope",
+    "The sweeps and the smokers",
+    "The sisters and the scan",
+    "The hen from Long Island",
+    "A key for one lock",
+    "Atossa comes back"
+   ],
+   "minutes": 56,
+   "size": 11371380,
+   "file": "books/emperor-of-all-maladies-1.zip",
+   "sha256": "2b8cd1634ab44bbc2c6d79ff27bfa5485d5d46b3c79c28610ad41271006f77ea"
   },
   {
    "id": "endurance",
@@ -944,6 +1030,33 @@
    "size": 8475085,
    "file": "books/influence-1.zip",
    "sha256": "8cd83ce87ec75f8415205058f3ad8aa36718e90c624ff90502d4f9a37daf84ec"
+  },
+  {
+   "id": "into-thin-air",
+   "title": "Into Thin Air",
+   "author": "Jon Krakauer",
+   "shelf": "ideas",
+   "topic": "Lives and travels",
+   "color": "#1F6F8B",
+   "art": "mountain",
+   "version": 1,
+   "tagline": "A reporter climbs Everest for a magazine, and comes down into a storm that kills his friends",
+   "about": "In May 1996 Jon Krakauer reached the top of Everest with a guided group, and a storm caught the climbers on their way down. This is his account of what happened and why, in the order he tells it. Other survivors remember some of it differently, and you'll hear about that too.",
+   "ideas": [
+    "Five minutes on the roof of the world",
+    "Sixty five thousand dollars",
+    "Learning to live on less air",
+    "The ropes that weren't there",
+    "The word that nobody checked",
+    "The huddle",
+    "Sleep well, my sweetheart",
+    "The man who woke up",
+    "Whose fault, and whose story"
+   ],
+   "minutes": 43,
+   "size": 7930138,
+   "file": "books/into-thin-air-1.zip",
+   "sha256": "b9014d6b67dda2133e3d486ad54e8b85dbbbba6a6fa7bab9a8eec54ca0cf65f6"
   },
   {
    "id": "lessons-of-history",
@@ -1511,6 +1624,33 @@
    "sha256": "51f4e4276dfe881a6e61a9be48eb172234265274289f2d5d401c359c32467721"
   },
   {
+   "id": "samarkand",
+   "title": "Samarkand",
+   "author": "Amin Maalouf",
+   "shelf": "ideas",
+   "topic": "Stories",
+   "color": "#1F7A8C",
+   "art": "key",
+   "version": 1,
+   "tagline": "A poet, a spymaster, and a book that sailed on the Titanic",
+   "about": "Amin Maalouf's novel of 1988 follows Omar Khayyam and an imagined manuscript of his poems, from Samarkand in 1072 to the Titanic in 1912. It is fiction that mixes real people and events with invented ones, and these ideas say which is which where it matters. Spoiler warning: the whole plot is given away, including the ending.",
+   "ideas": [
+    "The book at the bottom of the sea",
+    "A blank book in Samarkand",
+    "Three men on a road",
+    "The page that was out of order",
+    "The vizier and the sultan die",
+    "A grave under the blossoms",
+    "A boy named Omar",
+    "The American teacher",
+    "What the sea kept"
+   ],
+   "minutes": 45,
+   "size": 8547682,
+   "file": "books/samarkand-1.zip",
+   "sha256": "5134d2fe0d4e521d74843ebc9480d5d8f77b1ad5c0409268800800d83164480c"
+  },
+  {
    "id": "sapiens",
    "title": "Sapiens",
    "author": "Yuval Noah Harari",
@@ -1540,6 +1680,33 @@
    "size": 12177153,
    "file": "books/sapiens-1.zip",
    "sha256": "7832ce95cb373e568136e16706305dd9739348960d6d22b86fd6988efbbc2236"
+  },
+  {
+   "id": "shoe-dog",
+   "title": "Shoe Dog",
+   "author": "Phil Knight",
+   "shelf": "ideas",
+   "topic": "Business",
+   "color": "#D9480F",
+   "art": "path",
+   "version": 1,
+   "tagline": "A shy accountant, a car full of running shoes, and eighteen years on the edge of ruin",
+   "about": "Phil Knight's memoir covers the years from 1962 to 1980, when the company that became Nike was nearly always about to die. These ideas follow his story in order, from a dawn run in Oregon to the day he became rich and felt strangely sad. It's his own account, and some of it is a confession.",
+   "ideas": [
+    "A crazy idea before breakfast",
+    "The coach and the green Valiant",
+    "The man who wrote too many letters",
+    "The folder in the briefcase",
+    "Thirty five dollars for a swoosh",
+    "The waffle iron and the boy called Pre",
+    "The day the cheques bounced",
+    "Twenty five million dollars",
+    "Rich, and awake at night"
+   ],
+   "minutes": 42,
+   "size": 7998286,
+   "file": "books/shoe-dog-1.zip",
+   "sha256": "b344b30e807caa6b76cff881382c88520e7c40d1473dddd9bf20d09c9e698e25"
   },
   {
    "id": "silk-roads",
