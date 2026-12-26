@@ -697,6 +697,34 @@
    "sha256": "160e543ef3f7af15ccb62c3ba7b237a2a5a0b337bd17464f563db7059a95e560"
   },
   {
+   "id": "guns-of-august",
+   "title": "The Guns of August",
+   "author": "Barbara Tuchman",
+   "shelf": "ideas",
+   "topic": "European history",
+   "color": "#5B6236",
+   "art": "flag",
+   "version": 1,
+   "tagline": "One month in 1914, from the first marching orders to the edge of Paris",
+   "about": "Barbara Tuchman's famous history of 1962 follows the first month of the First World War, when every general had a plan and every plan broke. These ideas begin where the story of the war's causes ends, ride with the armies to the Marne, and point out where later historians think she got it wrong.",
+   "ideas": [
+    "Nine kings on horseback",
+    "Two plans in two safes",
+    "The day the Kaiser changed his mind",
+    "The king who said no",
+    "The ship that got away",
+    "The bloodiest day",
+    "The library at Louvain",
+    "Two generals who didn't meet",
+    "The long road south",
+    "Paris in a taxi"
+   ],
+   "minutes": 45,
+   "size": 9010393,
+   "file": "books/guns-of-august-1.zip",
+   "sha256": "3d11d5ba3adb530d63e5017d6bc9fab785859d6e5ddaee8c88d8b90345af698b"
+  },
+  {
    "id": "house-of-wisdom",
    "title": "The House of Wisdom",
    "author": "Jim Al-Khalili",
@@ -856,6 +884,34 @@
    "size": 7472373,
    "file": "books/longitude-2.zip",
    "sha256": "069b8ece134cf89c7aa3b7dbc035e909c2c02ac2c768f5c42fca65fe60c8555e"
+  },
+  {
+   "id": "lost-islamic-history",
+   "title": "Lost Islamic History",
+   "author": "Firas Alkhateeb",
+   "shelf": "ideas",
+   "topic": "Islamic history",
+   "color": "#8A5A1C",
+   "art": "tower",
+   "version": 1,
+   "tagline": "Fourteen centuries, from a cave outside Mecca to the borders drawn after a world war",
+   "about": "Firas Alkhateeb, an American history teacher, set out to tell the whole story of the Muslim world in one short book. He writes with sympathy, as a Muslim. These ideas follow his long road through its less familiar places, and stop where other historians see things differently.",
+   "ideas": [
+    "The cave and the contract",
+    "A dinner after the revolution",
+    "The spring the Mongols stopped",
+    "The king who spoiled the price of gold",
+    "Islam by sea",
+    "The keys of Granada",
+    "The house of Osman",
+    "The emperor who couldn't read",
+    "When Napoleon came to Cairo",
+    "Lines on the map"
+   ],
+   "minutes": 44,
+   "size": 8995059,
+   "file": "books/lost-islamic-history-1.zip",
+   "sha256": "bc7ed3dee0816a17a75ddc46abf58b893887a83093e2c18e8b9291581ddb9508"
   },
   {
    "id": "make-it-stick",
@@ -1262,6 +1318,33 @@
    "size": 11032337,
    "file": "books/range-1.zip",
    "sha256": "23bee5ab8f9895e0d6ba76fb8cab9466ec679c1da4cf602effa41d77b23da0cd"
+  },
+  {
+   "id": "saladin",
+   "title": "Saladin",
+   "author": "Anne-Marie Eddé",
+   "shelf": "ideas",
+   "topic": "Islamic history",
+   "color": "#1F6B4F",
+   "art": "shield",
+   "version": 1,
+   "tagline": "The man behind the legend, his letters, his money, his mistakes and his mercy",
+   "about": "Anne-Marie Eddé, a French historian of the medieval Middle East, spent years with the chronicles, letters and poems about Saladin. Her biography asks how a Kurdish officer's son became a sultan, how he presented himself, how he paid for it all, and why both East and West made a hero of him.",
+   "ideas": [
+    "The night they left Tikrit",
+    "The vizier who ended a dynasty",
+    "Fighting Muslims in the name of unity",
+    "Where the money went",
+    "The victory and the tent",
+    "Jerusalem, and the price of leaving",
+    "Richard, and the long siege of Acre",
+    "What was he like at home?",
+    "How a man became a legend"
+   ],
+   "minutes": 46,
+   "size": 9101143,
+   "file": "books/saladin-1.zip",
+   "sha256": "51f4e4276dfe881a6e61a9be48eb172234265274289f2d5d401c359c32467721"
   },
   {
    "id": "sapiens",
