@@ -42,6 +42,31 @@
    "sha256": "3cfd2be573e9eab5687bcb1786af8e4a24c6946c96d1201b1c3808b7d581871f"
   },
   {
+   "id": "anthropocene-reviewed",
+   "title": "The Anthropocene Reviewed",
+   "author": "John Green",
+   "shelf": "ideas",
+   "topic": "Nature",
+   "color": "#2B8C8C",
+   "art": "ring",
+   "version": 1,
+   "tagline": "Cave paintings, geese, comets and old songs, each marked out of five",
+   "about": "The novelist John Green reviews pieces of the human age on a five star scale, from teddy bears to sunsets. Behind the joke sits a serious question, how to love a world that's beautiful, damaged and often frightening. These ideas follow the stories he found and the answer he reached.",
+   "ideas": [
+    "Three stars for a bench",
+    "The cave we had to leave alone",
+    "The bear on the bed and the goose on the lawn",
+    "The film that pushed the lemmings",
+    "The song on the terrace",
+    "The comet and the dog's belly",
+    "We're here because we're here"
+   ],
+   "minutes": 37,
+   "size": 7097635,
+   "file": "books/anthropocene-reviewed-1.zip",
+   "sha256": "99dbf9da3b0c48df2f227a07e05df342f1756f7da5b3e6286a976edc45d4385f"
+  },
+  {
    "id": "art-of-impossible",
    "title": "The Art of Impossible",
    "author": "Steven Kotler",
@@ -98,6 +123,30 @@
    "sha256": "4d9b53f269b86f0634da6ab2f260be49a011c45b4da59df1ac9cf6e4af547662"
   },
   {
+   "id": "artists-way",
+   "title": "The Artist's Way",
+   "author": "Julia Cameron",
+   "shelf": "ideas",
+   "topic": "Creativity",
+   "color": "#E07A1F",
+   "art": "sun",
+   "version": 1,
+   "tagline": "Three pages, one outing a week, and a truce with the voice that says you can't",
+   "about": "Julia Cameron stopped drinking, feared she'd never write again, and built a twelve week course for people who are stuck. These ideas follow her odd, practical tools, and ask which of them hold up if you don't share her faith.",
+   "ideas": [
+    "The writer who feared being sober",
+    "Three pages before breakfast",
+    "A date with nobody else",
+    "The voice at your shoulder",
+    "What envy knows",
+    "The beetle at the window"
+   ],
+   "minutes": 31,
+   "size": 6013625,
+   "file": "books/artists-way-1.zip",
+   "sha256": "a069535967111497a3129b69b0a9bfec91e31405490060ee3accd9e7c27f8998"
+  },
+  {
    "id": "atomic-habits",
    "title": "Atomic Habits",
    "author": "James Clear",
@@ -123,6 +172,30 @@
    "size": 7977415,
    "file": "books/atomic-habits-3.zip",
    "sha256": "465f61ae24bf140d5c153d4f7544092859ca4f10267be3457752889045a0fc9b"
+  },
+  {
+   "id": "bad-feminist",
+   "title": "Bad Feminist",
+   "author": "Roxane Gay",
+   "shelf": "ideas",
+   "topic": "Society",
+   "color": "#D6336C",
+   "art": "flag",
+   "version": 1,
+   "tagline": "Pink, pop songs, Scrabble and the freedom of not being perfect",
+   "about": "Roxane Gay's essays of 2014 begin with a confession: she believes in feminism and often fails to live up to it. These ideas follow her through a board game, teenage novels, Hollywood films and a cornfield campus, and ask whether an imperfect believer is good enough.",
+   "ideas": [
+    "Knock me off now, please",
+    "Seven letters and a nemesis",
+    "The girl in the library book",
+    "Who gets to hold the pen?",
+    "I like you, even though you're mean",
+    "Better bad than not at all"
+   ],
+   "minutes": 31,
+   "size": 5881463,
+   "file": "books/bad-feminist-1.zip",
+   "sha256": "18af5d284318df6fea7ddbc9173e28052dbce81468f20dd3fab4115990a93fd6"
   },
   {
    "id": "behave",
@@ -304,6 +377,55 @@
    "sha256": "fecd639d96faca53d98d71bcef0f471ff7c30fcfe5f1f11f7d0f258c5540f3d1"
   },
   {
+   "id": "demon-haunted-world",
+   "title": "The Demon-Haunted World",
+   "author": "Carl Sagan",
+   "shelf": "ideas",
+   "topic": "Science",
+   "color": "#3B2F7F",
+   "art": "fire",
+   "version": 1,
+   "tagline": "How to keep your sense of wonder without being fooled",
+   "about": "In his last years the astronomer Carl Sagan wrote a defence of careful thinking, full of dragons, flying saucers, witches and fake gurus. These ideas follow his best stories, hand you his tools, and ask where he was too hopeful.",
+   "ideas": [
+    "The driver who loved Atlantis",
+    "There's a dragon in my garage",
+    "A toolkit for spotting baloney",
+    "The visitor at the end of the bed",
+    "Two men, a plank and a pint",
+    "The boy they called Dafty",
+    "Bread for letters"
+   ],
+   "minutes": 36,
+   "size": 6863365,
+   "file": "books/demon-haunted-world-1.zip",
+   "sha256": "5d9fdcf1c7b921057f75b999b5102f2d0696ac12d027c9bdb0ab27024f93c7c8"
+  },
+  {
+   "id": "designing-your-life",
+   "title": "Designing Your Life",
+   "author": "Bill Burnett and Dave Evans",
+   "shelf": "ideas",
+   "topic": "Productivity",
+   "color": "#1E88C7",
+   "art": "compass",
+   "version": 1,
+   "tagline": "Two Stanford designers treat a life as something you sketch, test and rebuild",
+   "about": "Bill Burnett and Dave Evans took the habits of product designers and pointed them at the question of how to live. These ideas follow their gauges, journals and rough drafts of the future, and ask what the evidence says and who gets to use them.",
+   "ideas": [
+    "The boy who followed Cousteau",
+    "Four needles on a dashboard",
+    "The diary of good hours",
+    "Three lives before breakfast",
+    "The café that worked too well",
+    "The jam and the photograph"
+   ],
+   "minutes": 31,
+   "size": 5833154,
+   "file": "books/designing-your-life-1.zip",
+   "sha256": "d5da887e2a02994555fcd1d55a0d89ce2cf6aeb51092d23be45a6503890d156c"
+  },
+  {
    "id": "destiny-disrupted",
    "title": "Destiny Disrupted",
    "author": "Tamim Ansary",
@@ -446,6 +568,30 @@
    "sha256": "bdc1294363ccb4de9bb2d6aef2aaa49926b9b522323f84a4d070c36cb0b6fbe5"
   },
   {
+   "id": "elements-of-style",
+   "title": "The Elements of Style",
+   "author": "William Strunk Jr. and E. B. White",
+   "shelf": "ideas",
+   "topic": "Creativity",
+   "color": "#4F5D2F",
+   "art": "board",
+   "version": 1,
+   "tagline": "A tiny, bossy book about writing, and the pupil who couldn't quite obey it",
+   "about": "A Cornell professor printed a few pages of rules for his students, and one of them grew up to write Charlotte's Web and bring the rules back to life. These ideas follow the advice that still works, the advice that linguists have torn apart, and what any of it can do for your next email.",
+   "ideas": [
+    "The professor who said it three times",
+    "Omit needless words",
+    "The rooster and the linguist",
+    "It rained every day for a week",
+    "Six people, and five went away",
+    "Soulwise, these are trying times"
+   ],
+   "minutes": 29,
+   "size": 5589004,
+   "file": "books/elements-of-style-1.zip",
+   "sha256": "b2ef03d5aed73304123722fd24b0e9d87aa59a192795cfd5dd5a7dfda6bb5a1c"
+  },
+  {
    "id": "entangled-life",
    "title": "Entangled Life",
    "author": "Merlin Sheldrake",
@@ -500,6 +646,30 @@
    "size": 9408695,
    "file": "books/eve-2.zip",
    "sha256": "b53e9fd527b45ed3b99bf6cdaa26e806ece285c0e3b7df0b43a0d943b5c4d4be"
+  },
+  {
+   "id": "everything-i-know-about-love",
+   "title": "Everything I Know About Love",
+   "author": "Dolly Alderton",
+   "shelf": "ideas",
+   "topic": "Love and family",
+   "color": "#E0537A",
+   "art": "heart",
+   "version": 1,
+   "tagline": "She went looking for a great romance, and found out that she already had one",
+   "about": "The British journalist Dolly Alderton wrote her twenties down with nothing tidied up: bad dates, worse parties, a grief, and one friendship that ran through all of it. These ideas follow that story, with some science about friendship added. It deals openly with drinking and loss.",
+   "ideas": [
+    "The girl who was in a hurry",
+    "The taxi to nowhere",
+    "When your best friend falls in love",
+    "Florence",
+    "The woman behind the box of tissues",
+    "What she knew at thirty"
+   ],
+   "minutes": 32,
+   "size": 5816623,
+   "file": "books/everything-i-know-about-love-1.zip",
+   "sha256": "3dded13e7418524c0fcef24115521f9de5ef90862478b6c62998a2b4100d0adc"
   },
   {
    "id": "five-am-club",
@@ -637,6 +807,31 @@
    "sha256": "1dd4b1b7b18b970c238b7056b9b0703979ea9eaea656d7a2361f603534f27488"
   },
   {
+   "id": "little-women",
+   "title": "Little Women",
+   "author": "Louisa May Alcott",
+   "shelf": "ideas",
+   "topic": "Stories",
+   "color": "#B85C7A",
+   "art": "heart",
+   "version": 1,
+   "tagline": "Four sisters, the real family behind them, and an author who had other plans",
+   "about": "Louisa May Alcott's novel of 1868 follows Meg, Jo, Beth and Amy March from girlhood to marriage and loss. These ideas weave the story together with the real Alcotts of Concord, Massachusetts. Be warned that the ending is given away, including who dies and who marries whom.",
+   "ideas": [
+    "The book she didn't want to write",
+    "A Christmas without presents",
+    "The father who lived on ideas",
+    "The burned book and the ice",
+    "Beth, and the girl called Lizzie",
+    "The wedding the readers demanded",
+    "What it cost her"
+   ],
+   "minutes": 35,
+   "size": 6660585,
+   "file": "books/little-women-1.zip",
+   "sha256": "7a0630f249c90209fc47d9c35a1bcca8db88b81e585a87a087b99edcd534325f"
+  },
+  {
    "id": "longitude",
    "title": "Longitude",
    "author": "Dava Sobel",
@@ -686,6 +881,31 @@
    "size": 6731491,
    "file": "books/make-it-stick-1.zip",
    "sha256": "cafd665b1cad82a53cc88a49036a8021e1a0f27d0838dd157c222ae4f9017591"
+  },
+  {
+   "id": "man-who-mistook-his-wife",
+   "title": "The Man Who Mistook His Wife for a Hat",
+   "author": "Oliver Sacks",
+   "shelf": "ideas",
+   "topic": "Science",
+   "color": "#A0522D",
+   "art": "eye",
+   "version": 1,
+   "tagline": "Strange cases from a neurologist's notebook, and the doubts about how he told them",
+   "about": "In 1985 the neurologist Oliver Sacks published a set of tales about people whose brains had lost, or gained, something most of us never notice. These ideas follow his most famous patients, and then turn to the storyteller himself, and to how far he can be trusted.",
+   "ideas": [
+    "The music teacher and the hat",
+    "The sailor who stayed in 1945",
+    "The woman who lost her body",
+    "The drummer with the extra spark",
+    "Somebody else's leg",
+    "The bench, the watch and the matches",
+    "The doctor in the mirror"
+   ],
+   "minutes": 36,
+   "size": 6800561,
+   "file": "books/man-who-mistook-his-wife-1.zip",
+   "sha256": "bc565b5d6a12951d204f4ed90a21890f2a804939a9ca924b582d5290c0696603"
   },
   {
    "id": "mans-search-for-meaning",
@@ -881,6 +1101,31 @@
    "size": 8685838,
    "file": "books/never-split-the-difference-1.zip",
    "sha256": "03ae1fe320f24e582cf82681a1b1d3e2a42c060353b2297aed6414e32fcde033"
+  },
+  {
+   "id": "neverending-story",
+   "title": "The Neverending Story",
+   "author": "Michael Ende",
+   "shelf": "ideas",
+   "topic": "Stories",
+   "color": "#7A1FA2",
+   "art": "loop",
+   "version": 1,
+   "tagline": "A boy steals a book, falls into it, and very nearly doesn't come back",
+   "about": "Michael Ende's 1979 novel is far stranger than the film that made it famous. These ideas tell the whole story, including the ending, which is given away here, and ask what it says about reading, wishing and coming home.",
+   "ideas": [
+    "The thief in the attic",
+    "A sickness called the Nothing",
+    "Three gates and a voice",
+    "The circle that had no way out",
+    "Do what you wish",
+    "The way home through the ice",
+    "The man who couldn't find the exit"
+   ],
+   "minutes": 36,
+   "size": 6828490,
+   "file": "books/neverending-story-1.zip",
+   "sha256": "6fd5bd42570b3dcaa1ede49d384ee04a3a7fe285b071df9080741964b40d9bc5"
   },
   {
    "id": "ornament-of-the-world",
@@ -1114,6 +1359,30 @@
    "sha256": "aa4da7e608fb216c6bd4b183354ee38eb6823059e1aed14824fe3f8d533d0808"
   },
   {
+   "id": "sophies-world",
+   "title": "Sophie's World",
+   "author": "Jostein Gaarder",
+   "shelf": "ideas",
+   "topic": "Philosophy",
+   "color": "#2E5AAC",
+   "art": "doc",
+   "version": 1,
+   "tagline": "A girl, a mailbox and three thousand years of questions",
+   "about": "A Norwegian teacher hid a whole history of philosophy inside a mystery about a girl who gets strange letters. These ideas follow Sophie from the first question to the great twist, so they give the ending away.",
+   "ideas": [
+    "Two questions in the mailbox",
+    "On the tip of the rabbit's fur",
+    "The cave and the horse biscuits",
+    "Red glasses",
+    "Somebody is dreaming us",
+    "What a stone doesn't have to do"
+   ],
+   "minutes": 33,
+   "size": 6061671,
+   "file": "books/sophies-world-1.zip",
+   "sha256": "3854ab586d9c59c5d7d0e121fd66258787dd3268c003c7c777bcba75dd8a3e1e"
+  },
+  {
    "id": "spqr",
    "title": "SPQR",
    "author": "Mary Beard",
@@ -1171,6 +1440,30 @@
    "size": 9223335,
    "file": "books/subtle-art-1.zip",
    "sha256": "531a3f87efcfa0f31a9662db61d3a0db38f2d8350c16a403db3d184f967d1121"
+  },
+  {
+   "id": "the-secret",
+   "title": "The Secret",
+   "author": "Rhonda Byrne",
+   "shelf": "ideas",
+   "topic": "Motivation",
+   "color": "#8B1E1E",
+   "art": "key",
+   "version": 1,
+   "tagline": "The wish that sold millions, and what happens when you test it",
+   "about": "Rhonda Byrne's bestseller says that your thoughts attract your life. These ideas tell where that claim came from, why it can feel so true, what happened when psychologists tested wishful dreaming, and what is worth keeping once the magic is gone.",
+   "ideas": [
+    "A bad year and an old book",
+    "The shopping catalogue",
+    "The clockmaker of Belfast, Maine",
+    "Red cars and drowned sailors",
+    "The trouble with a lovely daydream",
+    "The other side of the coin"
+   ],
+   "minutes": 29,
+   "size": 5652476,
+   "file": "books/the-secret-1.zip",
+   "sha256": "dd18b80f208bdabd05a36f2008ca57fda08a9a2ef9b30d9ee839775dc7e17443"
   },
   {
    "id": "thinking-fast-and-slow",
