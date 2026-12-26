@@ -1,17 +1,17 @@
 {
  "deckle": 1,
  "app": {
-  "code": 26,
-  "version": "1.26",
+  "code": 27,
+  "version": "1.27",
   "notes": [
-   "Small text change in the Library."
+   "100 new opening quotes in simple English."
   ],
   "size": 689672,
-  "file": "app/Deckle-1.26.apk",
-  "sha256": "4b1b96dbff1ab7dc69f685e4d8e1c0cb7e63d6f754f5ebc959fbe9e34c747f09"
+  "file": "app/Deckle-1.27.apk",
+  "sha256": "dd1292dd687ea1fe9e6336bb3cc9f1b38a585fbcb499b48b371c23c114ec5280"
  },
  "quotes": {
-  "version": 1,
+  "version": 2,
   "file": "quotes.txt"
  },
  "books": [
