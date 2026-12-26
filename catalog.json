@@ -174,6 +174,33 @@
    "sha256": "465f61ae24bf140d5c153d4f7544092859ca4f10267be3457752889045a0fc9b"
   },
   {
+   "id": "bad-blood",
+   "title": "Bad Blood",
+   "author": "John Carreyrou",
+   "shelf": "ideas",
+   "topic": "Business",
+   "color": "#8C1C2B",
+   "art": "eye",
+   "version": 1,
+   "tagline": "How a nine billion dollar company was built on a blood test that didn't work as promised",
+   "about": "John Carreyrou was the Wall Street Journal reporter whose stories led to the fall of Theranos, a start-up that said it could run a full range of blood tests from a finger prick. These ideas follow the promise, the machines, the people who believed, the people who spoke up, and what the courts decided after the book came out in 2018.",
+   "ideas": [
+    "One drop of blood",
+    "The glue robot",
+    "Trade secrets",
+    "What was in the box",
+    "The fear of missing out",
+    "The best board in America",
+    "Two young people in the lab",
+    "The reporter and the lawyers",
+    "Four counts, and twelve"
+   ],
+   "minutes": 46,
+   "size": 9159377,
+   "file": "books/bad-blood-1.zip",
+   "sha256": "27bf3e1cb475fcad95194e24608bf285941c9775b7007b49d58b588969e5bbf6"
+  },
+  {
    "id": "bad-feminist",
    "title": "Bad Feminist",
    "author": "Roxane Gay",
@@ -806,6 +833,33 @@
    "size": 9010393,
    "file": "books/guns-of-august-1.zip",
    "sha256": "3d11d5ba3adb530d63e5017d6bc9fab785859d6e5ddaee8c88d8b90345af698b"
+  },
+  {
+   "id": "henrietta-lacks",
+   "title": "The Immortal Life of Henrietta Lacks",
+   "author": "Rebecca Skloot",
+   "shelf": "ideas",
+   "topic": "Science",
+   "color": "#A23B4A",
+   "art": "seed",
+   "version": 1,
+   "tagline": "The woman behind the most famous cells in science, and the family nobody told",
+   "about": "In 1951 a few cells were taken from a young mother in Baltimore without her knowledge, and they never stopped growing. These ideas follow Henrietta Lacks, the science her cells made possible, and her family's long search for answers.",
+   "ideas": [
+    "The girl from the tobacco fields",
+    "Two small samples",
+    "The cells that wouldn't die",
+    "The factory and the needle",
+    "The cell that got everywhere",
+    "Who owns a spleen?",
+    "A question over dinner",
+    "Deborah and the reporter",
+    "Her name on the door"
+   ],
+   "minutes": 45,
+   "size": 8772683,
+   "file": "books/henrietta-lacks-1.zip",
+   "sha256": "4c1726f4e66a80c1c7aa3faf477ee5c944067f6d8224ad4691abdc35cf26a34d"
   },
   {
    "id": "house-of-wisdom",
@@ -1745,6 +1799,33 @@
    "size": 12828711,
    "file": "books/why-nations-fail-2.zip",
    "sha256": "dd8f916dd204804f9be1ac1dcb6029bc0cdaa42da599f411559522fce9b7b40c"
+  },
+  {
+   "id": "why-we-sleep",
+   "title": "Why We Sleep",
+   "author": "Matthew Walker",
+   "shelf": "ideas",
+   "topic": "Health",
+   "color": "#2E3F73",
+   "art": "eye",
+   "version": 1,
+   "tagline": "What happens in the third of life we never see, and which claims to take lightly",
+   "about": "In 2017 the sleep scientist Matthew Walker wrote a bestseller that made millions of people think again about their nights. These ideas follow its best stories, from a cave in Kentucky to birds that nap in the air, and say plainly where other researchers think he went too far.",
+   "ideas": [
+    "Two men in a cave",
+    "The boy with the restless eyes",
+    "The duck at the end of the row",
+    "The pianist's morning",
+    "The note nobody could read",
+    "Eleven days in San Diego",
+    "The school that began an hour later",
+    "The lamp and the little white pill",
+    "The man who checked chapter one"
+   ],
+   "minutes": 40,
+   "size": 7904668,
+   "file": "books/why-we-sleep-1.zip",
+   "sha256": "118df70573722e3534aaeda49262aeea989f2754fc4aea78a237a119fde0494e"
   }
  ]
 }
