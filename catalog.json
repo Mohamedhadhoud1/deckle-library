@@ -1,5 +1,15 @@
 {
  "deckle": 1,
+ "app": {
+  "code": 25,
+  "version": "1.25",
+  "notes": [
+   "Books now come from the Library, and updates arrive in the app."
+  ],
+  "size": 689672,
+  "file": "app/Deckle-1.25.apk",
+  "sha256": "308e3e5381a4bcc9f0d619fb025edafabc6b5e69fc67a66f7cf713a350b94108"
+ },
  "quotes": {
   "version": 1,
   "file": "quotes.txt"
