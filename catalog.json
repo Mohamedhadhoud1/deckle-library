@@ -2091,6 +2091,33 @@
    "sha256": "956a08e22e61e3b22a4aa51236ad1ae729b16f8168928591a48f86e00a6ef899"
   },
   {
+   "id": "stalingrad",
+   "title": "Stalingrad",
+   "author": "Antony Beevor",
+   "shelf": "ideas",
+   "topic": "European history",
+   "color": "#56616B",
+   "art": "shield",
+   "version": 1,
+   "tagline": "Five months in one ruined city that turned the Second World War",
+   "about": "Antony Beevor's history of 1998 tells the battle of 1942 and 1943 through the letters, diaries and reports of the people inside it, German and Soviet. These ideas go from the invasion to the last prisoners' return, and point out where a famous story or number is doubted. It is a hard story, with cruelty on both sides.",
+   "ideas": [
+    "The parcels from the front",
+    "Not one step back",
+    "The girls at the guns",
+    "Rats' war",
+    "The people in between",
+    "The trap",
+    "Five hundred tons a day",
+    "The field marshal in the basement",
+    "What the hill remembers"
+   ],
+   "minutes": 52,
+   "size": 9797549,
+   "file": "books/stalingrad-1.zip",
+   "sha256": "81d8cffc44a9083f1a303d227efc70aea4857035067766bb078b2aad2e5365e9"
+  },
+  {
    "id": "stolen-focus",
    "title": "Stolen Focus",
    "author": "Johann Hari",
