@@ -1231,6 +1231,37 @@
    "sha256": "e0d7f9284a91e438f7fda5b23de3cdd17e7a594b402ffb4f9202c50ae6d25e0d"
   },
   {
+   "id": "immense-world",
+   "title": "An Immense World",
+   "author": "Ed Yong",
+   "shelf": "ideas",
+   "topic": "Nature",
+   "color": "#1F6F78",
+   "art": "eye",
+   "version": 1,
+   "tagline": "Every animal lives inside its own version of the same planet",
+   "about": "Dogs smell the past, spiders think with their webs, and a fish sees with electricity. Ed Yong, a science writer who won the Pulitzer Prize, visits the researchers who try to work out what the world is like for other creatures, and shows how little of it reaches us.",
+   "ideas": [
+    "An elephant walks into a room",
+    "Reading with the nose",
+    "What are the stripes for?",
+    "The colour nobody can tell you about",
+    "Does it hurt?",
+    "Beetles that chase fire",
+    "The nose that is a hand",
+    "Songs in the stem",
+    "An owl in a room without light",
+    "The scream you cannot hear",
+    "A fish that dislikes a comb",
+    "The compass no one can find",
+    "Save the quiet, keep the dark"
+   ],
+   "minutes": 66,
+   "size": 12396789,
+   "file": "books/immense-world-1.zip",
+   "sha256": "52db0edc0ecf5e997d8b12297f5dea612cd1e4561799a8e0a75fe87c7ef94e5e"
+  },
+  {
    "id": "influence",
    "title": "Influence",
    "author": "Robert Cialdini",
@@ -1473,6 +1504,35 @@
    "size": 7472373,
    "file": "books/longitude-2.zip",
    "sha256": "069b8ece134cf89c7aa3b7dbc035e909c2c02ac2c768f5c42fca65fe60c8555e"
+  },
+  {
+   "id": "lost-city-of-z",
+   "title": "The Lost City of Z",
+   "author": "David Grann",
+   "shelf": "ideas",
+   "topic": "Lives and travels",
+   "color": "#4B6B1E",
+   "art": "compass",
+   "version": 1,
+   "tagline": "An explorer who vanished in the Amazon, and the city he was right about, almost",
+   "about": "David Grann's true story of 2009 follows Percy Fawcett, who walked into the Amazon in 1925 to find a lost city and never came out, and the many who went after him, Grann included. These ideas tell his journeys, his mistakes and what archaeologists have found there since, and say where experts think that the legend has grown.",
+   "ideas": [
+    "The last letter",
+    "How to make an explorer",
+    "The river of small things",
+    "The accordion",
+    "The man from the ice",
+    "The golden man",
+    "The colonel and the ouija board",
+    "The race",
+    "Dead Horse Camp",
+    "The ones who went after",
+    "Under their feet"
+   ],
+   "minutes": 63,
+   "size": 11481299,
+   "file": "books/lost-city-of-z-1.zip",
+   "sha256": "8ecbdd944f54bf42a9d4ed7c770cf7d3348cfd88e57183341be071007cd599e4"
   },
   {
    "id": "lost-islamic-history",
