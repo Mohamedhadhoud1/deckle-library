@@ -491,6 +491,38 @@
    "sha256": "bfe30778bfc6809ec5fc718fc5570cbe4a310cb3ac045cd460b9245731a61c83"
   },
   {
+   "id": "cosmos",
+   "title": "Cosmos",
+   "author": "Carl Sagan",
+   "shelf": "ideas",
+   "topic": "Science",
+   "color": "#2B3A8C",
+   "art": "sun",
+   "version": 1,
+   "tagline": "Thirteen billion years of history, told by some of its own ashes",
+   "about": "Carl Sagan's 1980 book, written together with his famous television series, tells the story of the universe and of the people who worked it out, from a librarian with a stick in Egypt to robots on Mars. Science has moved on in places, and these ideas say where. The wonder hasn't aged.",
+   "ideas": [
+    "The shores of the ocean",
+    "A stick, a well and a brain",
+    "The library that burned in our minds",
+    "The crab with a samurai face",
+    "The man who gave up a beautiful idea",
+    "Something exploded in Siberia",
+    "A machine that asked Mars a question",
+    "Two voyages, three hundred years apart",
+    "The people who asked how it works",
+    "The ashes of stars",
+    "A boy on a beam of light",
+    "The mule driver who measured the universe",
+    "A letter to whoever finds it",
+    "Who speaks for Earth?"
+   ],
+   "minutes": 75,
+   "size": 13995279,
+   "file": "books/cosmos-1.zip",
+   "sha256": "d536b8ec5d9380aa44815516bba87c26a9664d47353f7ce45264b8e95b6d20e9"
+  },
+  {
    "id": "courage-to-be-disliked",
    "title": "The Courage to Be Disliked",
    "author": "Ichiro Kishimi and Fumitake Koga",
