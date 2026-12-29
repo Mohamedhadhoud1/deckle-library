@@ -11,7 +11,7 @@
   "sha256": "2c363cc59c3357e3c7450416fe3d30691acdbee195e1ffd314cd820989a62410"
  },
  "quotes": {
-  "version": 2,
+  "version": 3,
   "file": "quotes.txt"
  },
  "books": [
