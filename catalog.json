@@ -2851,6 +2851,34 @@
    "sha256": "6922a25833ede284785746894d85576a798b7f2ff2d667a0495b78ceab42709e"
   },
   {
+   "id": "thinking-in-bets",
+   "title": "Thinking in Bets",
+   "author": "Annie Duke",
+   "shelf": "ideas",
+   "topic": "Psychology",
+   "color": "#1E7A55",
+   "art": "seesaw",
+   "version": 1,
+   "tagline": "A poker champion on making good decisions when luck has a vote",
+   "about": "Annie Duke left a doctorate in psychology one month before the end and won millions at poker. Her book asks how to decide well when you can't know everything and can't control luck. These ideas run from the most hated call in football to the promises we make to our future selves, with notes on where the science is weaker than it sounds.",
+   "ideas": [
+    "The worst call in history",
+    "One month from the end",
+    "We've all been to Des Moines",
+    "We believe it first",
+    "The man who reached for the ball",
+    "I don't want to hear it",
+    "Rules for finding the truth",
+    "The man who stays up late",
+    "Write the ending first",
+    "What a bet can't do"
+   ],
+   "minutes": 46,
+   "size": 8503798,
+   "file": "books/thinking-in-bets-1.zip",
+   "sha256": "66ed1ddcafe8ab4b73f6636bd65be0aef1eacb945152b8af484563ed05282426"
+  },
+  {
    "id": "unbroken",
    "title": "Unbroken",
    "author": "Laura Hillenbrand",
